@@ -28,7 +28,7 @@ header{
 }
 .bg{
   background-image:url('assets/photography/sun19.jpg');
-  background-size: contain;
+  background-size: cover;
   background-position: center;
   background-color: black;
   background-blend-mode: lighten;
