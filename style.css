@@ -27,11 +27,12 @@ header{
   padding-top: 20px;
 }
 .bg{
-  background-image:url('assets/photography/sun19.jpg');
+  background-image:url('assets/photography/sun7.jpg');
+  background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  background-color: black;
-  background-blend-mode: lighten;
+  background-blend-mode: multiply;
+  background-color: rgba(0, 0, 0, 0.85);
 }
 
 .info{
